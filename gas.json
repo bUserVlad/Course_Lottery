@@ -5,40 +5,40 @@
       "contractName": "FairLottery",
       "proxyChain": [],
       "deployment": {
-        "min": 3952067,
-        "max": 3952079,
-        "avg": 3952068,
-        "median": 3952067,
+        "min": 4169201,
+        "max": 4169213,
+        "avg": 4169202,
+        "median": 4169201,
         "count": 61,
-        "runtimeSize": 17958
+        "runtimeSize": 18440
       },
       "functions": {
         "checkIfWaitingList": {
-          "min": 27005,
-          "max": 27027,
-          "avg": 27016,
-          "median": 27017,
+          "min": 27041,
+          "max": 27051,
+          "avg": 27044,
+          "median": 27041,
           "count": 3
         },
         "checkIfWon": {
-          "min": 27050,
-          "max": 27062,
-          "avg": 27054,
-          "median": 27050,
+          "min": 27030,
+          "max": 27042,
+          "avg": 27038,
+          "median": 27042,
           "count": 6
         },
         "claimDeposit": {
-          "min": 56846,
-          "max": 62459,
-          "avg": 60788,
-          "median": 61924,
+          "min": 61625,
+          "max": 62441,
+          "avg": 61968,
+          "median": 61904,
           "count": 4
         },
         "commit": {
-          "min": 50243,
-          "max": 50255,
-          "avg": 50253,
-          "median": 50255,
+          "min": 50267,
+          "max": 50279,
+          "avg": 50277,
+          "median": 50279,
           "count": 15
         },
         "courseEnd": {
@@ -56,38 +56,38 @@
           "count": 61
         },
         "draw": {
-          "min": 71140,
-          "max": 270266,
-          "avg": 241610,
-          "median": 270266,
+          "min": 71121,
+          "max": 270247,
+          "avg": 241591,
+          "median": 270247,
           "count": 31
         },
         "finalize": {
-          "min": 34896,
-          "max": 55396,
-          "avg": 41096,
-          "median": 35496,
+          "min": 34877,
+          "max": 55377,
+          "avg": 41077,
+          "median": 35477,
           "count": 7
         },
         "forfeitedPool": {
-          "min": 23622,
-          "max": 23622,
-          "avg": 23622,
-          "median": 23622,
+          "min": 23533,
+          "max": 23533,
+          "avg": 23533,
+          "median": 23533,
           "count": 2
         },
         "generateCommitHash": {
-          "min": 23844,
-          "max": 24189,
-          "avg": 24125,
-          "median": 24189,
+          "min": 23822,
+          "max": 24167,
+          "avg": 24103,
+          "median": 24167,
           "count": 18
         },
         "getParticipants": {
-          "min": 23954,
-          "max": 29035,
-          "avg": 26512,
-          "median": 26529,
+          "min": 24043,
+          "max": 29124,
+          "avg": 26601,
+          "median": 26618,
           "count": 4
         },
         "getWaitingList": {
@@ -98,73 +98,73 @@
           "count": 16
         },
         "getWinners": {
-          "min": 23953,
-          "max": 29034,
-          "avg": 28695,
-          "median": 29034,
+          "min": 23975,
+          "max": 29056,
+          "avg": 28717,
+          "median": 29056,
           "count": 30
         },
         "lateRegister": {
-          "min": 111402,
-          "max": 111402,
-          "avg": 111402,
-          "median": 111402,
+          "min": 111426,
+          "max": 111426,
+          "avg": 111426,
+          "median": 111426,
           "count": 1
         },
         "leaveWaitingList": {
-          "min": 60787,
-          "max": 60787,
-          "avg": 60787,
-          "median": 60787,
+          "min": 60811,
+          "max": 60811,
+          "avg": 60811,
+          "median": 60811,
           "count": 1
         },
         "moneyDeposited": {
-          "min": 23534,
-          "max": 23534,
-          "avg": 23534,
-          "median": 23534,
+          "min": 23556,
+          "max": 23556,
+          "avg": 23556,
+          "median": 23556,
           "count": 1
         },
         "refundAfterPlaceGranted": {
-          "min": 75598,
-          "max": 134389,
-          "avg": 122351,
-          "median": 129066,
+          "min": 75600,
+          "max": 134391,
+          "avg": 122703,
+          "median": 129068,
           "count": 14
         },
         "refundWinnersAfterDeadline": {
-          "min": 58646,
-          "max": 68341,
-          "avg": 66402,
-          "median": 68341,
+          "min": 58647,
+          "max": 68342,
+          "avg": 65443,
+          "median": 68342,
           "count": 5
         },
         "register": {
-          "min": 109785,
-          "max": 124888,
-          "avg": 114679,
-          "median": 109795,
+          "min": 109809,
+          "max": 124912,
+          "avg": 114703,
+          "median": 109819,
           "count": 174
         },
         "registrationEnd": {
-          "min": 21485,
-          "max": 21485,
-          "avg": 21485,
-          "median": 21485,
+          "min": 21463,
+          "max": 21463,
+          "avg": 21463,
+          "median": 21463,
           "count": 61
         },
         "reveal": {
-          "min": 87097,
-          "max": 121489,
-          "avg": 110021,
-          "median": 121393,
+          "min": 87187,
+          "max": 121579,
+          "avg": 110111,
+          "median": 121483,
           "count": 6
         },
         "revealEnd": {
-          "min": 21528,
-          "max": 21528,
-          "avg": 21528,
-          "median": 21528,
+          "min": 21440,
+          "max": 21440,
+          "avg": 21440,
+          "median": 21440,
           "count": 61
         },
         "seed": {
@@ -175,31 +175,31 @@
           "count": 3
         },
         "unregister": {
-          "min": 65065,
-          "max": 67305,
-          "avg": 65438,
-          "median": 65065,
+          "min": 65084,
+          "max": 67324,
+          "avg": 65457,
+          "median": 65084,
           "count": 6
         },
         "updateMerkleTree": {
-          "min": 31203,
-          "max": 31203,
-          "avg": 31203,
-          "median": 31203,
+          "min": 31205,
+          "max": 31205,
+          "avg": 31205,
+          "median": 31205,
           "count": 1
         },
         "withdrawCourseFees": {
-          "min": 61862,
-          "max": 61862,
-          "avg": 61862,
-          "median": 61862,
+          "min": 61863,
+          "max": 61863,
+          "avg": 61863,
+          "median": 61863,
           "count": 1
         },
         "withdrawUndistributed": {
-          "min": 56886,
-          "max": 61586,
-          "avg": 59236,
-          "median": 59236,
+          "min": 56909,
+          "max": 61609,
+          "avg": 59259,
+          "median": 59259,
           "count": 2
         }
       }
