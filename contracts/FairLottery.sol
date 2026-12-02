@@ -166,7 +166,7 @@ contract FairLottery {
         return Phase.ReadyToDraw;
     } 
 
-    // Reverts if the function is called outside the expected phase,
+    // Reverts if the function is called outside the expected phase
     modifier inPhase(Phase expectedPhase) {
         if (currentPhase() != expectedPhase) revert WrongPhase();
         _;
@@ -364,7 +364,7 @@ contract FairLottery {
         emit Revealed(msg.sender);
     }
 
-    // Drawig the winners and waiters
+    // Drawing the winners and waiters
     function draw() external inPhase(Phase.ReadyToDraw){
         drawWinnersShuffleArray();
         phase = Phase.Drawn;
@@ -431,7 +431,7 @@ contract FairLottery {
         emit Finalized(forfeitedPool, forfeitedPoolPayOutToWinners);
     }
 
-    // Refunding winner with the deposit and forfeited amount or only forfeited aamount if the course costs
+    // Refunding winner with the deposit and forfeited amount or only forfeited amount if the course costs
     function refundWinnersAfterDeadline() external inPhase(Phase.Finished){
         Participant storage p = participants[msg.sender];
         if (!p.won) revert NotWinner();
