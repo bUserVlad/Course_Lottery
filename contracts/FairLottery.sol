@@ -321,7 +321,8 @@ contract FairLottery {
         p.waiting = false;
         moneyDeposited -= amount;
         
-        // Make sure to revert the statements above if deposit is not payable
+        // Makes sure to revert the statements above if deposit is not payable
+        // call instead of transfer: dev.to/ceasermikes002/understanding-send-transfer-and-call-in-solidity
         (bool ok, ) = payable(receivingAddress).call{value: amount}("");
         if (!ok) revert RefundFailed();
     }
